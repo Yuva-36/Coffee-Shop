@@ -1,9 +1,8 @@
-
-
 body
-{ 
+{
     background-color: #e2d9c8;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0;                       
 }
 
 /*header section Navbar*/
@@ -15,22 +14,22 @@ body
     background-position: center;
     padding: 10px;
     height: 550px;
-    width: 1300px;
-    margin:100px;
-    margin-bottom: 25px;
+    width: 90%;                        
+    max-width: 1330px;               
+    margin: 100px auto 25px;          
+    box-sizing: border-box;          
 }
-.NavBar
-h1,ul,li    
+.NavBar h1, .NavBar ul, .NavBar li    
 {
   display: inline;
   padding-inline: 30px;
   color: gainsboro;
-  padding-top:0; 
+  padding-top:0;
 }
 .NavBar li:hover
 {
    color:white;
-   font-style: bold;
+   font-weight: bold;                 
    cursor: pointer;
 }
 .NavBar
@@ -44,17 +43,17 @@ li
   padding-left: 15px;
 }
 .search-btn {
-  color: gainsboro;         
-  background: none;     
-  border: none;        
+  color: gainsboro;
+  background: none;
+  border: none;
   cursor: pointer;
   padding-left: 20%;
 }
 
 .search-btn:hover {
-  color: white;      
-}   
-#order 
+  color: white;
+}
+#order
 {
     padding-top: 100px;
     text-align: left;
@@ -93,12 +92,19 @@ li
   text-align: center;
   padding-bottom: 0px;
 }
+.Smallicons ul                        
+{
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
 .Smallicons ul li
 {
  color: #665c50;
  display: inline-block;
  line-height: 1px;
  font-size: 12px;
+ padding-inline: 30px;               
 }
 #hotcoffee
 {
@@ -124,15 +130,15 @@ li
 
 /*Specialcoffee section*/
 
-.Specialcoffee 
+.Specialcoffee
 {
   background-color:#f0eeea;
   padding: 10px;
-  height: 1150px;
-  width: 1310px;
-  margin: 90px; 
-  margin-top: 20px;
-  margin-bottom: 0;
+  height: auto;                    
+  width: 90%;                        
+  max-width: 1330px;                 
+  margin: 20px auto 0;                 
+  box-sizing: border-box;             
 }
 .Specialcoffee h2
 {
@@ -145,6 +151,8 @@ li
 .Specialcoffee ul
 {
   display: flex;
+  flex-wrap: wrap;                    
+  list-style: none;                   
   padding: 50px;
   padding-bottom: 10px;
   padding-top: 1px;
@@ -159,11 +167,15 @@ li
  margin: 15px;
  background :#f9f7f2;
  position: relative;
+ flex: 1 1 200px;                     
+ min-width: 0;                       
+ box-sizing: border-box;               
 }
 .Specialcoffee img
 {
   height:300px;
-  width: 250px 8px;
+  width: 100%;                        
+  box-sizing: border-box;            
   padding: 3px;
   border-radius: 10px;
   object-fit: cover;
@@ -185,8 +197,8 @@ li
 }
 .rupee
 {
-  display: inline;
-  padding-right: 100px;
+  display: inline-block;              
+  width: 55%;                         
   font-weight: bolder;
 }
 .Specialcoffee button
@@ -217,6 +229,8 @@ li
 .Specialdessert ul
 {
   display: flex;
+  flex-wrap: wrap;                    
+  list-style: none;                    
   padding: 50px;
   padding-top: 1px;
 }
@@ -230,11 +244,15 @@ li
  margin: 15px;
  background :#f9f7f2;
  position: relative;
+ flex: 1 1 200px;                   
+ min-width: 0;                         
+ box-sizing: border-box;             
 }
 .Specialdessert img
 {
   height:300px;
-  width: 250px 8px;
+  width: 100%;                       
+  box-sizing: border-box;            
   padding: 3px;
   border-radius: 10px;
   object-fit: cover;
@@ -254,12 +272,6 @@ li
 {
   font-size: 12px;
 }
-.rupee
-{
-  display: inline;
-  padding-right: 100px;
-  font-weight: bolder;
-}
 .Specialdessert button
 {
   background-color: black;
@@ -277,15 +289,19 @@ li
 .Coffeebetans
 {
   background-color:#e6dfd3;
-  width:1330px;
+  max-width: 1330px;                 
+  margin: 0 auto;                    
   display: flex;
-  justify-content: space-between; 
-  margin-left: 90px;
+  justify-content: space-between;
+  align-items: center;               
+  box-sizing: border-box;            
+  overflow: hidden;                
 }
 #handbeans
 {
   height:250px;
-  width:400px;
+  width:30%;                         
+  object-fit: cover;                   
   padding:0;
 }
 
@@ -312,7 +328,8 @@ li
 #scoopbeans
 {
   height:250px;
-  width:350px;
+  width:26%;                         
+  object-fit: cover;                   
 }
 
 
@@ -322,18 +339,22 @@ li
 {
   background-color:#f0eeea;
   padding: 10px;
-  height: 400px;
-  width: 1310px;
-  margin: 90px; 
-  margin-top: 0px;
-  margin-bottom: 0;
+  padding-bottom: 30px;               
+  height: auto;                      
+  width: 90%;                        
+  max-width: 1330px;                 
+  margin: 0 auto;                     
+  box-sizing: border-box;            
 }
 .Customerrow
 {
   display: flex;
-
+  gap: 25px;                          
+  padding: 0 5%;                     
+  box-sizing: border-box;
+  align-items: flex-start;            
 }
-.Customers h3 
+.Customers h3
 {
   text-align: center;
   font-style: italic;
@@ -348,14 +369,14 @@ li
 .Customer1
 {
   background-color:#efece6;
-  height: 170px;
-  width: 350px;
+  min-height: 170px;                  
+  flex: 1;                           
   margin-top: 20px;
-  margin-left: 90px;
+  margin-left: 0;                    
   border-color:#e6dfd3;
   border-style: solid;
   border-radius: 1px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); 
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   padding: 15px;
   padding-top: 10px;
   padding-bottom: 0px;
@@ -381,8 +402,8 @@ li
 
 .stars1
 {
-  margin-left: auto;   
-  color: #f39c12;      
+  margin-left: auto;
+  color: #f39c12;
   font-size: 14px;
   letter-spacing: 2px;
   padding-top: 10px;
@@ -401,10 +422,10 @@ li
 .Customer2
 {
   background-color:#efece6;
-  height: 200px;
-  width: 380px;
+  min-height: 200px;                 
+  flex: 1.1;                         
   margin-top: 10px;
-  margin-left: 25px;
+  margin-left: 0;                      
   border-color:#e6dfd3;
   border-style: solid;
   border-radius: 1px;
@@ -432,8 +453,8 @@ li
 
 .stars2
 {
-  margin-left: auto;   
-  color: #f39c12;      
+  margin-left: auto;
+  color: #f39c12;
   font-size: 16px;
   letter-spacing: 2px;
   padding-top: 10px;
@@ -446,12 +467,12 @@ li
   font-size: 15px;
 }
 
-.dot-circle 
-{         
+.dot-circle
+{
   display: flex;
   align-items: center;
   justify-content: center;
-  gap:10px;      
+  gap:10px;
   margin-top: 50px;
 }
 
@@ -460,7 +481,7 @@ li
   width: 10px;
   height: 10px;
   background: #d3d3d3;
-  border-radius: 50%;    
+  border-radius: 50%;
 }
 
 .dot-circle #one
@@ -468,7 +489,7 @@ li
   width: 10px;
   height: 10px;
   background:#333;
-  border-radius: 50%;      
+  border-radius: 50%;
 }
 
 
@@ -477,10 +498,10 @@ li
 .Customer3
 {
   background-color:#efece6;
-  height: 170px;
-  width: 350px;
+  min-height: 170px;                  
+  flex: 1;                             
   margin-top: 20px;
-  margin-left: 25px;
+  margin-left: 0;                      
   border-color:#e6dfd3;
   border-style: solid;
   border-radius: 1px;
@@ -510,8 +531,8 @@ li
 
 .stars3
 {
-  margin-left: auto;   
-  color: #f39c12;      
+  margin-left: auto;
+  color: #f39c12;
   font-size: 14px;
   letter-spacing: 2px;
   padding-top: 10px;
@@ -532,20 +553,23 @@ li
   background-color: #e2d9c8;
   display: flex;
   justify-content: space-between;
-  margin: 90px;
-  margin-top: 0px;
-  margin-right: 85px;
-  margin-bottom: 0px;
+  align-items: center;                
+  width: 90%;                        
+  max-width: 1330px;                  
+  margin: 0 auto;                     
+  box-sizing: border-box;             
 }
 
 .Subscribe #subleft
 {
   height:250px;
   width:250px;
+  object-fit: cover;                  
 }
-.sub 
+.sub
 {
   padding-top: 50px;
+  padding-bottom: 20px;                
 }
 .sub h2
 {
@@ -563,9 +587,10 @@ li
   border-style: solid;
   border-radius: 50px;
   border-color: whitesmoke;
-  background-color: white;  
+  background-color: white;
   height: 35px;
   width: 380px;
+  max-width: 100%;                   
   padding: 2px;
   margin-top: 5px;
   padding-left: 0px;
@@ -588,6 +613,7 @@ li
 {
   height: 250px;
   width: 250px;
+  object-fit: cover;                  
 }
 
 
@@ -595,13 +621,15 @@ li
 
 .Footer
 {
-  background-color:#30261c; 
-  height: 230px;
-  width: 1330px;
-  margin: 90px;
-  margin-top: 0px;
+  background-color:#30261c;
+  min-height: 230px;                  
+  width: 90%;                         
+  max-width: 1330px;                   
+  margin: 0 auto 90px;               
   display: flex;
   align-items: flex-start;
+  box-sizing: border-box;            
+  padding-bottom: 30px;                
 }
 .Footer h2 span
 {
@@ -619,38 +647,56 @@ li
   padding-right: 100px;
 }
 
-.list 
-{ 
+.list
+{
   border-collapse: collapse;
-  border-spacing: 0;            
-  height: auto;                 
+  border-spacing: 0;
+  height: auto;
   align-self: flex-start;
 }
-.list th 
-{ text-align: left; 
-  color: #e8e2d9; 
-  font-weight: 400; 
+.list th
+{ text-align: left;
+  color: #e8e2d9;
+  font-weight: 400;
   font-size: 16px;
-  padding-right: 110px;
+  padding-right: 4vw;                  
   padding-left: 25px;
   padding-top: 65px;
   padding-bottom:10px;
 }
-.list td 
-{ 
-  color: #b5aea6; 
-  font-size: 12px; 
+.list td
+{
+  color: #b5aea6;
+  font-size: 12px;
   padding-left:25px;
-  padding-top: 0px;
-  padding-top: 6px;             
+  padding-top: 6px;
   padding-bottom: 6px;
 }
 .list td.social
-{ 
-  vertical-align: top; 
+{
+  vertical-align: top;
 }
-.list td.social span 
-{ 
-  margin-right: 18px; 
-  font-size: 16px; 
+.list td.social span
+{
+  margin-right: 18px;
+  font-size: 16px;
+}
+
+
+/* Keeps layout from breaking on narrow screens */
+@media (max-width: 900px)
+{
+  .NavBar { height: auto; min-height: 450px; }
+  #order { padding-left: 20px; }
+  .Customerrow { flex-direction: column; padding: 0 3%; }
+  .Footer { flex-direction: column; }
+  .Footer h2 { padding: 30px 30px 0; }
+  .list th { padding-right: 20px; padding-top: 30px; }
+}
+@media (max-width: 700px)
+{
+  .Subscribe #subleft, .Subscribe #subright { display: none; }
+  .Subscribe { justify-content: center; }
+  .sub h2 { padding-left: 0; }
+  .sub p { padding-left: 0; }
 }
